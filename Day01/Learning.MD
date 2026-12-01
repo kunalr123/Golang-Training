@@ -1,6 +1,6 @@
 Day 01 
 - main should be main - no changes 
-- go.dev - package library - docs 
+- go.dev - std library - docs 
 - SET GOOS= windows / linux 
 - fmt.println(a ..any)
 
@@ -15,5 +15,21 @@ command
 - func pe bol do ki kya return karna hai, string ya int sab func test() string {}
 
 
---Lab03
+--Lab03,04
+- sum,_ -- for not using seocnd wlaa
+- multiple returns
 
+-- first alphabet of function -capital - public
+-- Args - prints all cmd line arguments 
+-- A Tour of GO 
+
+-- Bloat Factor - how many lines for if that right
+
+- defer - called at last of the function - prints at last 
+- recover - like a catch - error handled 
+
+
+
+
+- []int{2,34,5}
+- s := make([]int,i)  -- both are slices 
