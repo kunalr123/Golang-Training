@@ -33,3 +33,20 @@ command
 
 - []int{2,34,5}
 - s := make([]int,i)  -- both are slices 
+
+
+
+--method called n main we dont know from which intrface it is coming
+-- stringer is a type that describe itself as a string. fmt package look for the nterface
+
+
+-go mod  init name - go.mod file created
+-go mod tidy - check all files for external dependency, download in GOPATH, extra file go.sum and aslo modify go.mod
+
+go run . - run from folders, all files
+
+- exe file must be in config only while executing
+  config and exe file both in same 
+
+
+- wg.Done should be in each function of main when calling
