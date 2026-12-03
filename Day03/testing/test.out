@@ -1,0 +1,4 @@
+mode: set
+test/Lab.go:5.38,8.2 2 1
+test/Lab.go:10.28,13.2 2 1
+test/Lab.go:14.13,19.2 3 0

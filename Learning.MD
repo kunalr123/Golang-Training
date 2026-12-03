@@ -50,3 +50,30 @@ go run . - run from folders, all files
 
 
 - wg.Done should be in each function of main when calling
+
+
+json- unmarshal
+
+- database/Sql  - collection of interfaces and predesined structured - multiple implementation 
+- object - object relationall mapping
+
+--postgres 
+- pq (github.com/lib/pq)
+- postgres (gorm.io/driver/postgres)
+
+-go mod edit -replace mycalclib=..\mycalclib
+
+
+
+cmd>go mod init test 
+cmd>go test . 
+cmd>go test .  -v 
+
+
+- cover in go tool
+go test . -cover  -> 	show %age 
+	go test . -coverprofile  test.out =?	will create test.out file 
+	go tool cover -html=test.out -o test.html -> will convert out to html 
+
+cmd>go test . -bench=. -v
+cmd>go test . -bench=. -v  -test.count=100

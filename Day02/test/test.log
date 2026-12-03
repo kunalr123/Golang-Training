@@ -1,0 +1,6 @@
+logger: 2026/12/02 22:26:30 Hello, log file!
+logger: 2026/12/02 22:26:30 Application started
+logger: 2026/12/02 22:26:30 User Alice logged in with id 101
+logger: 2026/12/02 22:33:59 Hello, log file!
+logger: 2026/12/02 22:33:59 Application started
+logger: 2026/12/02 22:33:59 User Alice logged in with id 101
